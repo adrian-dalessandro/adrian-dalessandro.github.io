@@ -3,7 +3,6 @@
   venue: arxiv
   year: 2026
   description: "Siamese CNNs with specialized augmentations estimate cannabis potency using trichome and tissue-level features."
-  arxiv: 0000.0000
   image: potency.png
   type: paper
   authors: 
