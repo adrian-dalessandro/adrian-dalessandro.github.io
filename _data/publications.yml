@@ -1,3 +1,17 @@
+- id: thcpotency
+  title: "Computer Vision-Based Assessment of THC Content in Flower Tissue of Cannabis sativa L."
+  venue: arxiv
+  year: 2026
+  description: "Siamese CNNs with specialized augmentations estimate cannabis potency using trichome and tissue-level features."
+  arxiv: 0000.0000
+  image: potency.png
+  type: paper
+  authors: 
+    - darren
+    - adrian
+    - zamir
+    - ghassan
+
 - id: fgcount
   title: "FiGO: Fine-Grained Object Counting without Annotations"
   venue: arxiv
