@@ -8,3 +8,15 @@
   status: "Updated"
   path: "/datasets/lookalikes"
   description: "Counting specific objects when there are multiple visually similar objects in the scene is a challenging task. LookAlikes contains 14 broad categories and 37 fine-grained categories and is designed to benchmark fine-grained object counting. The dataset will be released upon acceptance of the associated paper. If you would like access in the meantime, please send an email."
+
+- id: stackcounting
+  title: "StackCounting"
+  task: "Counting Stacked Objects (Multi-View / 3D)"
+  image: "stackcount.png"
+  url: "stackcounting"
+  size: "13,100+"
+  size_unit: "scenes"
+  year: 2025
+  status: "Released"
+  path: "https://zenodo.org/records/15609540"
+  description: "Counting objects piled into a 3D stack requires reasoning about the objects you cannot see. StackCounting pairs real multi-view scenes with ground-truth counts and geometry (Stacks-3D-Real), a large set of synthetic 3D stacks with renders and meshes (Stacks-3D-Synth), and single-view real scenes with visible-object counts (Stacks-2D-Real). It accompanies <a href=\"https://arxiv.org/abs/2411.19149\">Counting Stacked Objects</a> (ICCV 2025, Oral) by Dumery et al.; I contributed a large portion of the real-world data capture."

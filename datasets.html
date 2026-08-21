@@ -49,7 +49,7 @@ permalink: /datasets/
 
             <p>{{ dataset.task }}</p>
             <p>
-              <strong>Size:</strong> {{ dataset.size }} images |
+              <strong>Size:</strong> {{ dataset.size }} {{ dataset.size_unit | default: "images" }} |
               <strong>Year:</strong> {{ dataset.year }} |
               <strong>Status:</strong> {{ dataset.status }}
             </p>
