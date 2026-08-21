@@ -30,23 +30,23 @@
     });
   </script>
   <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>LookAlikes Dataset | Adriano D’Alessandro</title>
+<title>LookAlikes Dataset v2 | Adriano D’Alessandro</title>
 <meta name="generator" content="Jekyll v3.10.0" />
-<meta property="og:title" content="LookAlikes Dataset" />
+<meta property="og:title" content="LookAlikes Dataset v2" />
 <meta property="og:locale" content="en_US" />
-<meta name="description" content="LookAlikes is a fine-grained object-counting dataset for evaluating the generalization of class-agnostic counting methods. Each image contains visually similar objects, from which only a subcategory must be counted. It ships with our paper Just Say the Word: Annotation-Free Fine-Grained Object Counting" />
-<meta property="og:description" content="LookAlikes is a fine-grained object-counting dataset for evaluating the generalization of class-agnostic counting methods. Each image contains visually similar objects, from which only a subcategory must be counted. It ships with our paper Just Say the Word: Annotation-Free Fine-Grained Object Counting" />
-<link rel="canonical" href="http://localhost:4000/datasets/lookalikes/" />
-<meta property="og:url" content="http://localhost:4000/datasets/lookalikes/" />
+<meta name="description" content="LookAlikes is a fine-grained object-counting dataset for evaluating the generalization of class-agnostic counting methods. Each image contains visually similar objects, from which only a subcategory must be counted. It ships with our paper FiGO: Fine-Grained Object Counting without Annotations" />
+<meta property="og:description" content="LookAlikes is a fine-grained object-counting dataset for evaluating the generalization of class-agnostic counting methods. Each image contains visually similar objects, from which only a subcategory must be counted. It ships with our paper FiGO: Fine-Grained Object Counting without Annotations" />
+<link rel="canonical" href="https://dalessandro.dev//datasets/lookalikes/" />
+<meta property="og:url" content="https://dalessandro.dev//datasets/lookalikes/" />
 <meta property="og:site_name" content="Adriano D’Alessandro" />
-<meta property="og:image" content="http://localhost:4000/images/lookalikes_share.png" />
+<meta property="og:image" content="https://dalessandro.dev//images/lookalikes_share.png" />
 <meta property="og:type" content="article" />
-<meta property="article:published_time" content="2025-09-08T13:41:16-07:00" />
+<meta property="article:published_time" content="2026-08-21T11:44:56-07:00" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta property="twitter:image" content="http://localhost:4000/images/lookalikes_share.png" />
-<meta property="twitter:title" content="LookAlikes Dataset" />
+<meta property="twitter:image" content="https://dalessandro.dev//images/lookalikes_share.png" />
+<meta property="twitter:title" content="LookAlikes Dataset v2" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2025-09-08T13:41:16-07:00","datePublished":"2025-09-08T13:41:16-07:00","description":"LookAlikes is a fine-grained object-counting dataset for evaluating the generalization of class-agnostic counting methods. Each image contains visually similar objects, from which only a subcategory must be counted. It ships with our paper Just Say the Word: Annotation-Free Fine-Grained Object Counting","headline":"LookAlikes Dataset","image":"http://localhost:4000/images/lookalikes_share.png","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/datasets/lookalikes/"},"url":"http://localhost:4000/datasets/lookalikes/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-08-21T11:44:56-07:00","datePublished":"2026-08-21T11:44:56-07:00","description":"LookAlikes is a fine-grained object-counting dataset for evaluating the generalization of class-agnostic counting methods. Each image contains visually similar objects, from which only a subcategory must be counted. It ships with our paper FiGO: Fine-Grained Object Counting without Annotations","headline":"LookAlikes Dataset v2","image":"https://dalessandro.dev//images/lookalikes_share.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://dalessandro.dev//datasets/lookalikes/"},"url":"https://dalessandro.dev//datasets/lookalikes/"}</script>
 <!-- End Jekyll SEO tag -->
 
 </head>
@@ -100,7 +100,7 @@
   <!-- add these helper classes ↓↓↓ -->
   <div class="hero-foot is-flex is-align-items-flex-end">
     <div class="container is-max-desktop has-text-white">
-      <h1 class="title is-marginless is-size-1-desktop is-size-2-tablet is-size-2-mobile">LookAlikes Dataset</h1>
+      <h1 class="title is-marginless is-size-1-desktop is-size-2-tablet is-size-2-mobile">LookAlikes Dataset v2</h1>
 
       <div class="meta-pills is-align-content-end">
         <span class="pill is-size-7-mobile"><i class="far fa-calendar"></i>2025</span>
@@ -114,9 +114,13 @@
 
   <section class="section">
     <div class="container content is-max-desktop">
-      <h1 id="overview">Overview</h1>
+      <div style="background-color: #fff3cd; color: #856404; padding: 10px; border: 1px solid #ffeeba;">
+  <strong>NOTE:</strong> The dataset link is currently offline as I upload the new v2 of the LookAlikes dataset. This is the dataset used to evaluate methods in our FiGO paper.
+</div>
+
+<h1 id="overview">Overview</h1>
 <p><strong>LOOKALIKES</strong> is a fine-grained object-counting dataset that ships with our paper
-<a href="https://arxiv.org/abs/2504.11705"><strong>Just Say the Word: Annotation-Free Fine-Grained Object Counting</strong></a> — D’Alessandro, Mahdavi-Amiri, Hamarneh (2025).</p>
+<a href="https://arxiv.org/abs/2504.11705"><strong>FiGO: Fine-Grained Object Counting without Annotations</strong></a> — D’Alessandro, Mahdavi-Amiri, Hamarneh (2025).</p>
 
 <p>What it’s for: stress-testing <strong>text-specified, class-agnostic counting</strong> models (i.e., zero-shot / prompt-shot / open-world, or whatever we’re calling it these days). The dataset is <strong>test-only</strong> and deliberately tricky: most images contain <strong>multiple visually similar sibling sub-categories</strong> (e.g., jalapeño vs. habanero, penne vs. gnocchi), and the task is to <strong>count only the instances of the requested sub-category</strong> given a text prompt.</p>
 
@@ -154,9 +158,9 @@
 <p><strong>Dataset stats</strong></p>
 
 <ul>
-  <li><strong>Images:</strong> 1,037</li>
-  <li><strong>Domains:</strong> peppers, apples, pasta, potatoes, tomatoes, waterfowl, wildflowers, gemstone finishes</li>
-  <li><strong>Sub-categories:</strong> 27</li>
+  <li><strong>Images:</strong> 1,190</li>
+  <li><strong>Domains:</strong> peppers, apples, pasta, potatoes, tomatoes, waterfowl, wildflowers, etc.</li>
+  <li><strong>Sub-categories:</strong> 37</li>
   <li><strong>Annotation type:</strong> point labels per instance (+ per-subcategory counts)</li>
   <li><strong>Avg density:</strong> 36.4 objs/img (max 656)</li>
   <li><strong>Multi-class:</strong> 83% of images contain ≥2 sibling sub-categories</li>
@@ -230,7 +234,7 @@
 <h2 id="6-citation">6) Citation</h2>
 
 <div class="language-bibtex highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">@article</span><span class="p">{</span><span class="nl">dalessandro2025justsaytheword</span><span class="p">,</span>
-  <span class="na">title</span>   <span class="p">=</span> <span class="s">{Just Say the Word: Annotation-Free Fine-Grained Object Counting}</span><span class="p">,</span>
+  <span class="na">title</span>   <span class="p">=</span> <span class="s">{FiGO: Fine-Grained Object Counting without Annotations}</span><span class="p">,</span>
   <span class="na">author</span>  <span class="p">=</span> <span class="s">{D'Alessandro, Adrian and Mahdavi-Amiri, Ali and Hamarneh, Ghassan}</span><span class="p">,</span>
   <span class="na">journal</span> <span class="p">=</span> <span class="s">{arXiv preprint arXiv:2504.11705}</span><span class="p">,</span>
   <span class="na">year</span>    <span class="p">=</span> <span class="s">{2025}</span>

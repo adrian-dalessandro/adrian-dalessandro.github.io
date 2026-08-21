@@ -36,14 +36,14 @@
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="I’m a computer vision researcher and PhD candidate living in Vancouver. My work focuses on object counting with limited data, and lately, I’ve been diving into using synthetic data from latent diffusion models to train counting models. I’m also into things like plant agriculture and biodiversity—basically, anywhere counting and nature intersect in interesting ways." />
 <meta property="og:description" content="I’m a computer vision researcher and PhD candidate living in Vancouver. My work focuses on object counting with limited data, and lately, I’ve been diving into using synthetic data from latent diffusion models to train counting models. I’m also into things like plant agriculture and biodiversity—basically, anywhere counting and nature intersect in interesting ways." />
-<link rel="canonical" href="http://localhost:4000/datasets/" />
-<meta property="og:url" content="http://localhost:4000/datasets/" />
+<link rel="canonical" href="https://dalessandro.dev//datasets/" />
+<meta property="og:url" content="https://dalessandro.dev//datasets/" />
 <meta property="og:site_name" content="Adriano D’Alessandro" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Datasets" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"I’m a computer vision researcher and PhD candidate living in Vancouver. My work focuses on object counting with limited data, and lately, I’ve been diving into using synthetic data from latent diffusion models to train counting models. I’m also into things like plant agriculture and biodiversity—basically, anywhere counting and nature intersect in interesting ways.","headline":"Datasets","url":"http://localhost:4000/datasets/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"I’m a computer vision researcher and PhD candidate living in Vancouver. My work focuses on object counting with limited data, and lately, I’ve been diving into using synthetic data from latent diffusion models to train counting models. I’m also into things like plant agriculture and biodiversity—basically, anywhere counting and nature intersect in interesting ways.","headline":"Datasets","url":"https://dalessandro.dev//datasets/"}</script>
 <!-- End Jekyll SEO tag -->
 
 </head>
@@ -119,11 +119,47 @@
 
             <p>Fine-Grained Object Counting</p>
             <p>
-              <strong>Size:</strong> 1037 images |
+              <strong>Size:</strong> 1190 images |
+              <strong>Year:</strong> 2025 |
+              <strong>Status:</strong> Updated
+            </p>
+            <p class="publication-description">Counting specific objects when there are multiple visually similar objects in the scene is a challenging task. LookAlikes contains 14 broad categories and 37 fine-grained categories and is designed to benchmark fine-grained object counting. The dataset will be released upon acceptance of the associated paper. If you would like access in the meantime, please send an email.</p>
+          </div>
+        </div>
+      </div>
+
+      
+
+      
+      
+      
+
+      <div class="publication-block columns">
+        <div class="column is-3">
+          <div class="publication-image">
+            
+              <a href="https://zenodo.org/records/15609540">
+                <img alt="StackCounting" src="/images/stackcount.png" />
+              </a>
+            
+          </div>
+        </div>
+
+        <div class="column">
+          <div class="content">
+            <h3 class="publication-title">
+              
+                <a href="https://zenodo.org/records/15609540">StackCounting</a>
+              
+            </h3>
+
+            <p>Counting Stacked Objects (Multi-View / 3D)</p>
+            <p>
+              <strong>Size:</strong> 13,100+ scenes |
               <strong>Year:</strong> 2025 |
               <strong>Status:</strong> Released
             </p>
-            <p class="publication-description">Counting specific objects when there are multiple visually similar objects in the scene is a challenging task. LookAlikes contains 8 broad categories and 27 fine-grained categories and is designed to benchmark fine-grained object counting. The dataset will be released upon acceptance of the associated paper. If you would like access in the meantime, please send an email.</p>
+            <p class="publication-description">Counting objects piled into a 3D stack requires reasoning about the objects you cannot see. StackCounting pairs real multi-view scenes with ground-truth counts and geometry (Stacks-3D-Real), a large set of synthetic 3D stacks with renders and meshes (Stacks-3D-Synth), and single-view real scenes with visible-object counts (Stacks-2D-Real). It accompanies <a href="https://arxiv.org/abs/2411.19149">Counting Stacked Objects</a> (ICCV 2025, Oral) by Dumery et al.; I contributed a large portion of the real-world data capture.</p>
           </div>
         </div>
       </div>
