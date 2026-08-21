@@ -1,3 +1,15 @@
+- id: recount
+  title: "RECOUNT: Reference-guided Counting with Synthetic Visual Exemplars"
+  venue: arxiv
+  year: 2026
+  description: "Telling a counter what to count with a single reference image instead of text, expanded by a diffusion model into a gallery of visual exemplars."
+  image: recound_logo.jpeg
+  type: paper
+  authors:
+    - adrian
+    - ali
+    - ghassan
+
 - id: thcpotency
   title: "Computer Vision-Based Assessment of THC Content in Flower Tissue of Cannabis sativa L."
   venue: arxiv
