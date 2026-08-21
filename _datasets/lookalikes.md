@@ -52,7 +52,7 @@ Data-LookAlikes/
 
 **Dataset stats**
 
-* **Images:** 1,129
+* **Images:** 1,120
 * **Domains:** peppers, apples, pasta, potatoes, tomatoes, waterfowl, wildflowers, etc.
 * **Sub-categories:** 37
 * **Annotation type:** point labels per instance (+ per-subcategory counts)

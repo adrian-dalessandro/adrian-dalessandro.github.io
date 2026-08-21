@@ -3,7 +3,7 @@
   task: "Fine-Grained Object Counting"
   image: "lookalikes.png"
   url: "lookalikes"
-  size: 1129
+  size: 1120
   year: 2025
   status: "Available"
   path: "/datasets/lookalikes"
