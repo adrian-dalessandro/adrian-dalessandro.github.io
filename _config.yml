@@ -24,7 +24,7 @@ position: PhD Candidate (Computer Science)
 email: adrian.c.dalessandro@gmail.com
 description: I’m a computer vision researcher and PhD candidate living in Vancouver. My work focuses on object counting with limited data, and lately, I’ve been diving into using synthetic data from latent diffusion models to train counting models. I’m also into things like plant agriculture and biodiversity—basically, anywhere counting and nature intersect in interesting ways.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://dalessandro.dev/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://dalessandro.dev" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: KeunhongP
 github_username: adrian-dalessandro
 google_scholar: FvPiYsEAAAAJ
@@ -36,6 +36,7 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 sass:
   style: compact
@@ -43,11 +44,16 @@ sass:
 collections:
   posts:
     output: true # Ensures blog posts are generated as individual pages
-
-collections:
   datasets:
     output: true # Enables individual pages for each dataset
     permalink: /datasets/:name/ # Custom URL structure for dataset pages
+
+# Default social-share image; pages may override with their own `image:`
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/portrait.jpg
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
