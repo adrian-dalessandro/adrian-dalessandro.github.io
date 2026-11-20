@@ -1,3 +1,9 @@
+- date: Nov 2026
+  description: We have released a new work on layout-guided class-agnostic counting called LGCount.
+
+- date: Oct 2026
+  description: RECOUNT has been accepted to WACV 2027.
+
 - date: Aug 2026
   description: The <a href="/datasets/lookalikes">LookAlikes Dataset</a> is back online! Version 2 is now available for download, with more data and fine-grained categories.
 

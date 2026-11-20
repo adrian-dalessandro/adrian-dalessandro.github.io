@@ -1,3 +1,15 @@
+- id: lgcount
+  title: "LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting"
+  venue: arxiv
+  year: 2026
+  description: "A VLM writes a structured layout saying what to count, where, and what to ignore, and a diffusion model trained to follow layouts turns it into a density map."
+  image: lgcount_demo.jpeg
+  type: paper
+  authors:
+    - adrian
+    - ali
+    - ghassan
+
 - id: recount
   title: "RECOUNT: Reference-guided Counting with Synthetic Visual Exemplars"
   venue: WACV
