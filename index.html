@@ -147,6 +147,12 @@ description: >-
                 <span>Code</span>
               </a>
               {% endif %}
+              {% if publication.demo %}
+              <a class="external-link button is-small is-ghost" href="{{ publication.demo }}">
+                <span class="icon">🤗</span>
+                <span>Demo</span>
+              </a>
+              {% endif %}
             </div>
             <!--/ Publication Links. -->
           </div>
