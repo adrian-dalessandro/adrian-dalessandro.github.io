@@ -18,6 +18,7 @@
   venue: WACV
   year: 2027
   description: "Telling a counter what to count with a single reference image instead of text, expanded by a diffusion model into a gallery of visual exemplars."
+  arxiv: 2608.20621
   image: recound_logo.jpeg
   type: paper
   authors:
