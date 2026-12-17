@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<main class="dataset-page">
+
+<section
+  class="hero is-medium dataset-hero is-link has-background"
+  style="--hero-img:url('{{ (page.splash | default: page.image) | relative_url }}')">
+  <div class="hero-body"></div>
+  <div class="hero-foot is-flex is-align-items-flex-end">
+    <div class="container is-max-desktop has-text-white">
+      <h1 class="title is-marginless is-size-1-desktop is-size-2-tablet is-size-2-mobile">{{ page.title }}</h1>
+      {% if page.subtitle %}
+      <p class="subtitle has-text-white is-size-5-desktop is-size-6-mobile" style="margin-top:.5rem">{{ page.subtitle }}</p>
+      {% endif %}
+
+      <div class="meta-pills is-align-content-end">
+        {% if page.venue %}<span class="pill is-size-7-mobile"><i class="fas fa-scroll"></i>{{ page.venue }}</span>{% endif %}
+        {% if page.year %}<span class="pill is-size-7-mobile"><i class="far fa-calendar"></i>{{ page.year }}</span>{% endif %}
+        {% if page.authors %}<span class="pill is-size-7-mobile"><i class="far fa-user"></i>{{ page.authors }}</span>{% endif %}
+        {% if page.task %}<span class="pill is-size-7-mobile"><i class="fas fa-layer-group"></i>{{ page.task }}</span>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-bottom:0">
+  <div class="container is-max-desktop has-text-centered">
+    <div class="buttons is-centered">
+      {% if page.arxiv %}
+      <a class="external-link button is-dark is-rounded" href="https://arxiv.org/abs/{{ page.arxiv }}">
+        <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span>
+      </a>
+      <a class="external-link button is-dark is-rounded" href="https://arxiv.org/pdf/{{ page.arxiv }}.pdf">
+        <span class="icon"><i class="fas fa-file-pdf"></i></span><span>PDF</span>
+      </a>
+      {% endif %}
+      {% if page.github %}
+      <a class="external-link button is-dark is-rounded" href="https://github.com/{{ page.github }}">
+        <span class="icon"><i class="fa fab fa-github"></i></span><span>Code</span>
+      </a>
+      {% endif %}
+      {% if page.demo %}
+      <a class="external-link button is-dark is-rounded" href="{{ page.demo }}">
+        <span class="icon">🤗</span><span>Live Demo</span>
+      </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container content is-max-desktop">
+    {{ content }}
+  </div>
+</section>
+</main>

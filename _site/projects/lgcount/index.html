@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="/css/fontawesome.all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" rel="stylesheet">
+  <link href="/css/bulma.min.css" rel="stylesheet">
+  <link href="/css/index.css" rel="stylesheet">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script defer src="/js/fontawesome.all.min.js"></script>
+  <script src="/js/index.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const navbarBurgers = Array.from(document.querySelectorAll(".navbar-burger"));
+      navbarBurgers.forEach((burger) => {
+        burger.addEventListener("click", () => {
+          const target = document.querySelector(".navbar-menu");
+          burger.classList.toggle("is-active");
+          target.classList.toggle("is-active");
+        });
+      });
+    });
+  </script>
+  <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>LGCount | Adriano D’Alessandro</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="LGCount" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="A VLM writes a structured layout saying what to count, where, and what to ignore, and a diffusion model trained to follow layouts turns it into a density map." />
+<meta property="og:description" content="A VLM writes a structured layout saying what to count, where, and what to ignore, and a diffusion model trained to follow layouts turns it into a density map." />
+<link rel="canonical" href="https://dalessandro.dev/projects/lgcount/" />
+<meta property="og:url" content="https://dalessandro.dev/projects/lgcount/" />
+<meta property="og:site_name" content="Adriano D’Alessandro" />
+<meta property="og:image" content="https://dalessandro.dev/images/lgcount_demo.jpeg" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-16T17:57:30-07:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://dalessandro.dev/images/lgcount_demo.jpeg" />
+<meta property="twitter:title" content="LGCount" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-16T17:57:30-07:00","datePublished":"2026-12-16T17:57:30-07:00","description":"A VLM writes a structured layout saying what to count, where, and what to ignore, and a diffusion model trained to follow layouts turns it into a density map.","headline":"LGCount","image":"https://dalessandro.dev/images/lgcount_demo.jpeg","mainEntityOfPage":{"@type":"WebPage","@id":"https://dalessandro.dev/projects/lgcount/"},"url":"https://dalessandro.dev/projects/lgcount/"}</script>
+<!-- End Jekyll SEO tag -->
+
+</head>
+
+<body>
+  
+  <nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+    <div class="navbar-menu">
+      <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+        <a class="navbar-item" href="/">
+          <span class="icon">
+            <i class="fas fa-home"></i>
+          </span>
+          <span>Home</span>
+        </a>
+        <a class="navbar-item" href="/resume.html">
+          <span class="icon">
+            <i class="fas fa-file-alt"></i>
+          </span>
+          <span>Resume</span>
+        </a>
+        <a class="navbar-item" href="/blog/">
+          <span class="icon"><i class="fas fa-pencil-alt"></i></span>
+          <span>Blog</span>
+        </a>
+        <a class="navbar-item" href="/datasets/">
+          <span class="icon"><i class="fas fa-database"></i>
+          </span>
+          <span>Datasets</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+<!-- End nav bar -->
+<main>
+    <main class="dataset-page">
+
+<section
+  class="hero is-medium dataset-hero is-link has-background"
+  style="--hero-img:url('/images/lgcount_hero.jpg')">
+  <div class="hero-body"></div>
+  <div class="hero-foot is-flex is-align-items-flex-end">
+    <div class="container is-max-desktop has-text-white">
+      <h1 class="title is-marginless is-size-1-desktop is-size-2-tablet is-size-2-mobile">LGCount</h1>
+      
+      <p class="subtitle has-text-white is-size-5-desktop is-size-6-mobile" style="margin-top:.5rem">Layout-Guided Diffusion for Zero-Shot Object Counting</p>
+      
+
+      <div class="meta-pills is-align-content-end">
+        <span class="pill is-size-7-mobile"><i class="fas fa-scroll"></i>Preprint</span>
+        <span class="pill is-size-7-mobile"><i class="far fa-calendar"></i>2026</span>
+        <span class="pill is-size-7-mobile"><i class="far fa-user"></i>D'Alessandro, Mahdavi-Amiri, Hamarneh</span>
+        <span class="pill is-size-7-mobile"><i class="fas fa-layer-group"></i>Fine-Grained Object Counting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-bottom:0">
+  <div class="container is-max-desktop has-text-centered">
+    <div class="buttons is-centered">
+      
+      <a class="external-link button is-dark is-rounded" href="https://arxiv.org/abs/2611.33344">
+        <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span>
+      </a>
+      <a class="external-link button is-dark is-rounded" href="https://arxiv.org/pdf/2611.33344.pdf">
+        <span class="icon"><i class="fas fa-file-pdf"></i></span><span>PDF</span>
+      </a>
+      
+      
+      <a class="external-link button is-dark is-rounded" href="https://github.com/adrian-dalessandro/LGCount">
+        <span class="icon"><i class="fa fab fa-github"></i></span><span>Code</span>
+      </a>
+      
+      
+      <a class="external-link button is-dark is-rounded" href="https://huggingface.co/spaces/adriano-dalessandro/lgcount">
+        <span class="icon">🤗</span><span>Live Demo</span>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container content is-max-desktop">
+    <h2 id="counting-is-mostly-an-argument-about-what-counts">Counting is mostly an argument about what counts</h2>
+
+<p>Hand someone a photograph of a flock of flamingos standing in still water and
+ask them to count the birds. Do the reflections count? Or a basket of mixed
+eggs: do you want the quail eggs, the chicken eggs, or all of them?</p>
+
+<p>Every counting method has to settle that question before it can start counting,
+and the way a method lets you settle it is the most interesting thing about it.
+Zero-shot counters let you type a class name, which scales but is thin: a name
+cannot say <em>not the ones in the reflection</em>, cannot say <em>the pods, not the peas
+inside them</em>, and struggles to separate two fine-grained categories that look
+nearly identical. The recent fix is to mine <strong>pseudo-exemplars</strong> — use the text
+to retrieve a few boxes, then feed those into a few-shot pipeline — which uses
+language as a weak retrieval mechanism and discards everything structured about
+it.</p>
+
+<p>We see pseudo-exemplar mining as a small instance of a larger question: <em>what is
+in this image, where is each relevant object, what are the distractors, and how
+do they relate?</em> A method that answers the larger question gets the smaller one
+for free.</p>
+
+<hr />
+
+<h2 id="prompting-with-a-layout-coarse-localization-and-semantic-reasoning">Prompting with a Layout: Coarse Localization and Semantic Reasoning</h2>
+
+<p>Vision-language models answer that larger question of what to count, and recent ones can write the answer down as a structured <strong>layout</strong>: a json data structure with named objects, descriptions and coordinates.</p>
+
+<figure class="wide">
+  <img src="/images/lgcount_layout.png" alt="A layout written for a photograph of waterfowl: a declared region, three target rows for female mallards, and seven negative rows covering mute swans, a male mallard, and Canada geese." />
+  <figcaption>A layout for <em>count the female mallards</em>. It names a region,
+  points at a few instances, and writes down its own negatives without any user
+  input beyond the class name.</figcaption>
+</figure>
+
+<p>A layout is a richer specification than a box because it carries a more complete structure of the scene. It says which of two lookalikes is meant, which region holds them, which objects to ignore, and what counts as a single object. For example, a photograph of a pea pod is equally a photograph of the peas inside it, and only text can say which you meant. It adapts to each individual image, and it requires no additional annotation.</p>
+
+<hr />
+
+<h2 id="two-responsibilities-and-two-models">Two Responsibilities and Two Models</h2>
+
+<p>A layout says <em>what</em> to count. It does not say <em>how many</em> objects there are. VLMs do not produce calibrated counts or density maps, so we defer that job to a downstream counter. Thus, we satisfy the two responsibilities were two models. The VLM for producing the layout by analyzing the scene, and the counter for converting that layout into a density map.</p>
+
+<figure>
+  <img src="/images/lgcount_method.png" alt="The LGCount pipeline: one photograph and two different requests go to a prompt upsampler, which writes two different layouts, which a counter turns into two different density maps." />
+  <figcaption>One photograph, two requests. The upsampler writes a different layout for each; the counter turns each layout into a different density map whose sum is the count.</figcaption>
+</figure>
+
+<p>The upsampler supplies the semantics and the counter supplies the magnitude, and the measurements follow that split. The upsampler alone is already a reasonable counter where scenes are sparse and the difficulty is semantic, reaching 8.80 MAE on LOOKALIKES, but it degrades badly as scenes become dense, with an RMSE of 67.97 on FSC-147. Adding the counter nearly halves MAE on FSC-147 and cuts its RMSE more than threefold, while the gain on LOOKALIKES is smaller.</p>
+
+<p>The counter itself is a text-to-image diffusion model adapted into a dense predictor. The field has coalesced around detection backbones, which are not designed to consume a layout; recent generators are, because they separate comprehension from synthesis, where a VLM writes the layout and the generator is trained to follow it. Rather than teach a detector to follow instructions, we took a model that already follows instructions and taught it to count, reading the layout alongside the image latents and predicting a density map in a single forward pass with no iterative denoising.</p>
+
+<hr />
+
+<h2 id="the-training-data-synthetic-counterfactuals">The Training Data: Synthetic Counterfactuals</h2>
+
+<p>FSC-147 provides a single category per image, so every prompt has the same answer and a model can satisfy its loss by ignoring the text. We therefore build <strong>synthetic counterfactual scenes</strong> that pair one image with several instructions, each with its own density map. A model that ignores the prompt cannot fit such data.</p>
+
+<figure>
+  <img src="/images/lgcount_training.jpg" alt="Ten synthetic scenes, each containing two co-mingled populations with separate point annotations: crows and song sparrows, stones and aquamarines, salami and ribs, black beans and chickpeas, beanies and baseball caps." />
+  <figcaption>Counterfactual training scenes. Two populations share one
+  photograph, and each has its own answer.</figcaption>
+</figure>
+
+<p>Training without them costs 2.51 MAE on FSC-147 and 4.71 on LOOKALIKES, the larger loss falling on the benchmark that requires telling similar categories apart. The cost in RMSE is larger still on both, which is the signature of a categorical failure rather than a uniform one: with nothing forcing the layout to be read, the counter falls back on the dominant repeating object, and where that is not the requested category it is wrong by a large margin rather than a small one.</p>
+
+<hr />
+
+<h2 id="what-it-buys-you">What it buys you</h2>
+
+<figure>
+  <img src="/images/lgcount_qualitative.jpg" alt="Twenty predictions: fine-grained pairs on identical photographs, granularity pairs, body parts, and a reflection pair." />
+  <figcaption>In each pair the photograph is identical, and only the request —
+  and the layout it produces — differs.</figcaption>
+</figure>
+
+<p>The fine-grained pairs are the clearest evidence that the counter follows the specification, with lookalike categories separated under different prompt specifications. Granularity is controlled the same way. Asked for pea pods the counter places mass on the pods, and asked for peas on the same image it places mass on the loose peas around them. Feet, hands and heads are each requested in turn on one photograph of a group of people. The final pair asks for a region rather than a category: the people beside a pool, and then the people reflected in it.</p>
+
+<hr />
+
+<h2 id="try-it">Try it</h2>
+
+<p>There is a <a href="https://huggingface.co/spaces/adriano-dalessandro/lgcount"><strong>live demo</strong></a>
+running on free GPU: pick a photograph, pick a layout, and watch where the
+density lands.</p>
+
+<p>The <a href="https://github.com/adrian-dalessandro/LGCount"><strong>code</strong></a> runs both stages,
+and the <a href="https://arxiv.org/abs/2611.33344"><strong>paper</strong></a> has the full tables
+and ablations.</p>
+
+<figure>
+  <img src="/images/lgcount_splash.jpg" alt="Flamingos counted with and without their reflections; a basket of eggs counted as quail eggs and then as chicken eggs." />
+</figure>
+
+<hr />
+
+<h2 id="citation">Citation</h2>
+
+<div class="language-bibtex highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">@article</span><span class="p">{</span><span class="nl">d2026lgcount</span><span class="p">,</span>
+  <span class="na">title</span>   <span class="p">=</span> <span class="s">{LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting}</span><span class="p">,</span>
+  <span class="na">author</span>  <span class="p">=</span> <span class="s">{D'Alessandro, Adriano and Mahdavi-Amiri, Ali and Hamarneh, Ghassan}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{arXiv preprint arXiv:2611.33344}</span><span class="p">,</span>
+  <span class="na">year</span>    <span class="p">=</span> <span class="s">{2026}</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+  </div>
+</section>
+</main>
+
+</main>
+<!-- Start footer section -->
+<footer class="footer">
+    <div class="container">
+      <div class="content footer-links has-text-centered">
+        <a href="mailto:adrian.c.dalessandro@gmail.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a class="external-link" href="https://github.com/adrian-dalessandro">
+          <i class="fab fa-github"></i>
+        </a>
+        <a class="external-link" href="https://scholar.google.com/citations?user=FvPiYsEAAAAJ">
+          <i class="ai ai-google-scholar"></i>
+        </a>
+        <a class="external-link" href="https://bsky.app/profile/adrian-dalessandro.bsky.social">
+          <i class="fab fa-bluesky"></i>
+        </a>
+      </div>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              Adapted from <a href="https://github.com/keunhong/keunhong.github.io">this template</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

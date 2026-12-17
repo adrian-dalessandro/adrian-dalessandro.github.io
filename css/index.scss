@@ -326,3 +326,11 @@
       }
     }
   }
+/* project pages: let a very wide figure break out of the text column */
+.dataset-page .content figure.wide{
+  width: min(1500px, 94vw);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.dataset-page .content figure.wide img{ width: 100%; }

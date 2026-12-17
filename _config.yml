@@ -47,6 +47,9 @@ collections:
   datasets:
     output: true # Enables individual pages for each dataset
     permalink: /datasets/:name/ # Custom URL structure for dataset pages
+  projects:
+    output: true # Enables individual pages for each project
+    permalink: /projects/:name/ # Custom URL structure for project pages
 
 # Default social-share image; pages may override with their own `image:`
 defaults:

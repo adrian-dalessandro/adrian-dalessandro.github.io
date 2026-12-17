@@ -4,6 +4,7 @@
   year: 2026
   description: "A VLM writes a structured layout saying what to count, where, and what to ignore, and a diffusion model trained to follow layouts turns it into a density map."
   arxiv: 2611.33344
+  project_page: /projects/lgcount/
   github: adrian-dalessandro/LGCount
   demo: https://huggingface.co/spaces/adriano-dalessandro/lgcount
   image: lgcount_demo.jpeg
