@@ -1,6 +1,7 @@
 ---
 layout: project
-title: "LGCount"
+title: "LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting"
+hero_title: "LGCount"
 subtitle: "Layout-Guided Diffusion for Zero-Shot Object Counting"
 year: 2026
 venue: "Preprint"
@@ -11,7 +12,7 @@ image: "/images/lgcount_demo.jpeg"
 arxiv: 2611.33344
 github: adrian-dalessandro/LGCount
 demo: https://huggingface.co/spaces/adriano-dalessandro/lgcount
-description: "A VLM writes a structured layout saying what to count, where, and what to ignore, and a diffusion model trained to follow layouts turns it into a density map."
+description: "A vision-language model writes a layout saying what to count, where, and what to ignore; a diffusion counter turns it into a density map."
 ---
 
 ## Counting is mostly an argument about what counts
